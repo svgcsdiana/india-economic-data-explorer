@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "india-economic-data-explorer"
+version = "0.1.0"
+description = "An open-source Streamlit explorer for World Bank economic indicators."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["streamlit>=1.36,<2", "pandas>=2.0,<3", "plotly>=5.20,<7", "requests>=2.31,<3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
